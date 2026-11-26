@@ -1,0 +1,33 @@
+{
+  "form_url": "https://f.wps.cn/g/qL9McPlI/",
+  "data_file": "data.txt",
+  "cookie_file": "qqdoc_cookies.json",
+  "profile_dir": ".edge_profile_pw",
+  "input_selector": "textarea[placeholder*=\"请输入\"], textarea[placeholder*=\"填写\"], input[type=\"text\"][placeholder*=\"请输入\"], input[type=\"text\"][placeholder*=\"填写\"]",
+  "input_timeout": 60,
+  "submit_button_text": "提交",
+  "confirm_button_text": "确认",
+  "submit_timeout": 10,
+  "confirm_timeout": 3,
+  "result_wait_ms": 400,
+  "success_keywords": [
+    "提交成功",
+    "已提交",
+    "成功"
+  ],
+  "failure_keywords": [
+    "服务繁忙",
+    "失败",
+    "错误",
+    "已结束",
+    "已截止",
+    "重复提交",
+    "请登录"
+  ],
+  "screenshot_on_failure": true,
+  "sound_alert": true,
+  "webhook_url": "",
+  "log_dir": "logs",
+  "scan_url": "https://f.wps.cn/g/qL9McPlI/",
+  "prefill_file": "prefill.json"
+}

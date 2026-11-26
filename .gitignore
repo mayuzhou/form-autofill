@@ -1,0 +1,26 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 浏览器登录态
+.edge_profile_pw/
+.edge_profile/
+
+# 运行日志
+logs/
+*.log
+
+# 敏感数据 / 个人数据（登录凭证、答案、抓包）
+qqdoc_cookies.json
+request.txt
+data.txt
+prefill.json
+
+# 打包产物
+*.zip
